@@ -1,8 +1,31 @@
-<p>
-<img src="assets/profile/hero.svg" width="100%" alt="Tenzin: Mathematics & Computer Science at UC San Diego. Focus: backend engineering, API design, databases.">
-<a href="https://github.com/tenzin-ja/cardfolio"><img src="assets/profile/projects.svg" width="100%" alt="Featured build: Cardfolio, a trading-card collection and portfolio tracker (Python, FastAPI, SQLAlchemy, pytest). Next build: coming soon."></a>
-<img src="assets/profile/stack.svg" width="100%" alt="Core competencies: Python, SQL, Git, FastAPI, SQLAlchemy, pytest. Currently learning backend architecture, API design and database design.">
-<img src="assets/profile/status.svg" width="100%" alt="Status: building Cardfolio">
-</p>
+<img src="assets/tenzin-py.svg" alt="tenzin.py: a Python class describing Tenzin, an aspiring software engineer studying Math-CS at UC San Diego" width="100%">
 
-<sub>↳ tenzin-ja // made with purpose · <a href="https://github.com/tenzin-ja">github</a></sub>
+### 📄 `now.md`
+
+- 🃏 Building **[Cardfolio](https://github.com/tenzin-ja/cardfolio)**: a trading-card collection & portfolio tracker
+- 🧱 Learning backend architecture, API design, and database design
+- 🎓 Studying Math–CS at UC San Diego
+
+### ⚙️ `stack.toml`
+
+```toml
+[languages]
+primary = ["Python", "SQL"]
+
+[backend]
+framework = "FastAPI"
+orm       = "SQLAlchemy"
+testing   = "pytest"
+
+[tools]
+vcs = "Git"
+```
+
+### 💭 `notes.txt`
+
+```text
+TODO: <your fun fact here>
+TODO: <what you do when you're not coding>
+```
+
+<sub>🐍 <code>tenzin.py</code> · compiled with curiosity · last modified: today</sub>
