@@ -38,5 +38,3 @@ when I'm not coding:
   - learning
   - doomscrolling 
 ```
-
-<sub>🐍 <code>tenzin.py</code> · compiled with curiosity · last modified: today</sub>
