@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="290" viewBox="0 0 840 290">
+  <style>
+    text { font-family: 'JetBrains Mono','SFMono-Regular',Consolas,'DejaVu Sans Mono',monospace; font-size: 14px; white-space: pre; }
+    .ln { fill: #3b4256; text-anchor: end; }
+    .k { fill: #c792ea; } .s { fill: #c3e88d; } .c { fill: #ffcb6b; } .f { fill: #82aaff; } .t { fill: #d6deeb; } .m { fill: #5c6a82; font-style: italic; } .o { fill: #89ddff; }
+    .l { opacity: 0; animation: show .01s linear forwards; }
+    @keyframes show { to { opacity: 1; } }
+    .cur { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+  <rect width="840" height="290" rx="10" fill="#0f111a"/>
+  <rect x=".5" y=".5" width="839" height="289" rx="10" fill="none" stroke="#1f2335"/>
+  <!-- tab bar -->
+  <path d="M0 10 a10 10 0 0 1 10 -10 h820 a10 10 0 0 1 10 10 v28 h-840 z" fill="#090b10"/>
+  <rect x="0" y="0" width="150" height="38" fill="#0f111a"/>
+  <rect x="0" y="0" width="150" height="2" fill="#82aaff"/>
+  <text x="20" y="24" style="font-size:12.5px" class="t"><tspan fill="#ffcb6b">◆</tspan>  tenzin.py</text>
+  <text x="170" y="24" style="font-size:12.5px" fill="#4b5263">now.md     stack.toml</text>
+
+  <g transform="translate(0,70)">
+    <text x="44" y="0" class="ln">1</text><text x="44" y="22" class="ln">2</text><text x="44" y="44" class="ln">3</text>
+    <text x="44" y="66" class="ln">4</text><text x="44" y="88" class="ln">5</text><text x="44" y="110" class="ln">6</text>
+    <text x="44" y="132" class="ln">7</text><text x="44" y="154" class="ln">8</text><text x="44" y="176" class="ln">9</text>
+    
+
+    <text class="l" style="animation-delay:.2s"  x="66" y="0"><tspan class="k">from</tspan><tspan class="t"> ucsd </tspan><tspan class="k">import</tspan><tspan class="c"> MathCS</tspan></text>
+    <text class="l" style="animation-delay:.6s"  x="66" y="44"><tspan class="k">class</tspan><tspan class="c"> Tenzin</tspan><tspan class="o">(</tspan><tspan class="c">Engineer</tspan><tspan class="o">):</tspan></text>
+    <text class="l m" style="animation-delay:.9s" x="66" y="66">    """Aspiring engineer, learning by building."""</text>
+    <text class="l" style="animation-delay:1.3s" x="66" y="110"><tspan class="t">    major    </tspan><tspan class="o">= </tspan><tspan class="c">MathCS</tspan><tspan class="o">(</tspan><tspan class="t">school</tspan><tspan class="o">=</tspan><tspan class="s">"UC San Diego"</tspan><tspan class="o">)</tspan></text>
+    <text class="l" style="animation-delay:1.6s" x="66" y="132"><tspan class="t">    location </tspan><tspan class="o">= </tspan><tspan class="s">"California"</tspan></text>
+    <text class="l" style="animation-delay:1.9s" x="66" y="154"><tspan class="t">    stack    </tspan><tspan class="o">= [</tspan><tspan class="s">"python"</tspan><tspan class="o">, </tspan><tspan class="s">"django"</tspan><tspan class="o">, </tspan><tspan class="s">"fastapi"</tspan><tspan class="o">, </tspan><tspan class="s">"postgres"</tspan><tspan class="o">, </tspan><tspan class="s">"redis"</tspan><tspan class="o">, </tspan><tspan class="s">"docker"</tspan><tspan class="o">]</tspan></text>
+    <g class="l" style="animation-delay:2.3s"><rect class="cur" x="66" y="164" width="2" height="17" fill="#ffcb6b"/></g>
+  </g>
+
+  <!-- status bar -->
+  <path d="M0 264 h840 v16 a10 10 0 0 1 -10 10 h-820 a10 10 0 0 1 -10 -10 z" fill="#090b10"/>
+  <text x="16" y="282" style="font-size:11.5px" fill="#82aaff">⎇ main</text>
+  <text x="80" y="282" style="font-size:11.5px" fill="#c3e88d">✓ tests passing</text>
+  <text x="824" y="282" style="font-size:11.5px" fill="#4b5263" text-anchor="end">Python  ·  UTF-8  ·  Ln 9, Col 1</text>
+</svg>
