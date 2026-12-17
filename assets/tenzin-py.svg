@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="356" viewBox="0 0 840 356">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="290" viewBox="0 0 840 290">
   <style>
     text { font-family: 'JetBrains Mono','SFMono-Regular',Consolas,'DejaVu Sans Mono',monospace; font-size: 14px; white-space: pre; }
     .ln { fill: #3b4256; text-anchor: end; }
@@ -8,8 +8,8 @@
     .cur { animation: blink 1s steps(1) infinite; }
     @keyframes blink { 50% { opacity: 0; } }
   </style>
-  <rect width="840" height="356" rx="10" fill="#0f111a"/>
-  <rect x=".5" y=".5" width="839" height="355" rx="10" fill="none" stroke="#1f2335"/>
+  <rect width="840" height="290" rx="10" fill="#0f111a"/>
+  <rect x=".5" y=".5" width="839" height="289" rx="10" fill="none" stroke="#1f2335"/>
   <!-- tab bar -->
   <path d="M0 10 a10 10 0 0 1 10 -10 h820 a10 10 0 0 1 10 10 v28 h-840 z" fill="#090b10"/>
   <rect x="0" y="0" width="150" height="38" fill="#0f111a"/>
@@ -21,22 +21,20 @@
     <text x="44" y="0" class="ln">1</text><text x="44" y="22" class="ln">2</text><text x="44" y="44" class="ln">3</text>
     <text x="44" y="66" class="ln">4</text><text x="44" y="88" class="ln">5</text><text x="44" y="110" class="ln">6</text>
     <text x="44" y="132" class="ln">7</text><text x="44" y="154" class="ln">8</text><text x="44" y="176" class="ln">9</text>
-    <text x="44" y="198" class="ln">10</text><text x="44" y="220" class="ln">11</text><text x="44" y="242" class="ln">12</text>
+    
 
     <text class="l" style="animation-delay:.2s"  x="66" y="0"><tspan class="k">from</tspan><tspan class="t"> ucsd </tspan><tspan class="k">import</tspan><tspan class="c"> MathCS</tspan></text>
     <text class="l" style="animation-delay:.6s"  x="66" y="44"><tspan class="k">class</tspan><tspan class="c"> Tenzin</tspan><tspan class="o">(</tspan><tspan class="c">Engineer</tspan><tspan class="o">):</tspan></text>
-    <text class="l m" style="animation-delay:.9s" x="66" y="66">    """aspiring software engineer. learns by building."""</text>
+    <text class="l m" style="animation-delay:.9s" x="66" y="66">    """Aspiring software engineer who learns best by building real things."""</text>
     <text class="l" style="animation-delay:1.3s" x="66" y="110"><tspan class="t">    major    </tspan><tspan class="o">= </tspan><tspan class="c">MathCS</tspan><tspan class="o">(</tspan><tspan class="t">school</tspan><tspan class="o">=</tspan><tspan class="s">"UC San Diego"</tspan><tspan class="o">)</tspan></text>
     <text class="l" style="animation-delay:1.6s" x="66" y="132"><tspan class="t">    location </tspan><tspan class="o">= </tspan><tspan class="s">"California"</tspan></text>
     <text class="l" style="animation-delay:1.9s" x="66" y="154"><tspan class="t">    stack    </tspan><tspan class="o">= [</tspan><tspan class="s">"python"</tspan><tspan class="o">, </tspan><tspan class="s">"fastapi"</tspan><tspan class="o">, </tspan><tspan class="s">"sqlalchemy"</tspan><tspan class="o">, </tspan><tspan class="s">"sql"</tspan><tspan class="o">, </tspan><tspan class="s">"pytest"</tspan><tspan class="o">, </tspan><tspan class="s">"git"</tspan><tspan class="o">]</tspan></text>
-    <text class="l" style="animation-delay:2.4s" x="66" y="198"><tspan class="k">    def</tspan><tspan class="f"> now</tspan><tspan class="o">(</tspan><tspan class="t">self</tspan><tspan class="o">) -&gt; </tspan><tspan class="c">Project</tspan><tspan class="o">:</tspan></text>
-    <text class="l" style="animation-delay:2.8s" x="66" y="220"><tspan class="k">        return</tspan><tspan class="c"> Project</tspan><tspan class="o">(</tspan><tspan class="s">"cardfolio"</tspan><tspan class="o">, </tspan><tspan class="s">"trading-card portfolio tracker"</tspan><tspan class="o">)</tspan></text>
-    <g class="l" style="animation-delay:3.2s"><rect class="cur" x="66" y="230" width="2" height="17" fill="#ffcb6b"/></g>
+    <g class="l" style="animation-delay:2.3s"><rect class="cur" x="66" y="164" width="2" height="17" fill="#ffcb6b"/></g>
   </g>
 
   <!-- status bar -->
-  <path d="M0 330 h840 v16 a10 10 0 0 1 -10 10 h-820 a10 10 0 0 1 -10 -10 z" fill="#090b10"/>
-  <text x="16" y="348" style="font-size:11.5px" fill="#82aaff">⎇ main</text>
-  <text x="80" y="348" style="font-size:11.5px" fill="#c3e88d">✓ tests passing</text>
-  <text x="824" y="348" style="font-size:11.5px" fill="#4b5263" text-anchor="end">Python  ·  UTF-8  ·  Ln 12, Col 1</text>
+  <path d="M0 264 h840 v16 a10 10 0 0 1 -10 10 h-820 a10 10 0 0 1 -10 -10 z" fill="#090b10"/>
+  <text x="16" y="282" style="font-size:11.5px" fill="#82aaff">⎇ main</text>
+  <text x="80" y="282" style="font-size:11.5px" fill="#c3e88d">✓ tests passing</text>
+  <text x="824" y="282" style="font-size:11.5px" fill="#4b5263" text-anchor="end">Python  ·  UTF-8  ·  Ln 9, Col 1</text>
 </svg>

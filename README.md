@@ -24,8 +24,10 @@ vcs = "Git"
 ### 💭 `notes.txt`
 
 ```text
-TODO: <your fun fact here>
-TODO: <what you do when you're not coding>
+when I'm not coding:
+  - listening to music
+  - hitting the gym
+  - doomscrolling (it's research, I promise)
 ```
 
 <sub>🐍 <code>tenzin.py</code> · compiled with curiosity · last modified: today</sub>
