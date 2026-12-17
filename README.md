@@ -2,6 +2,7 @@
 
 ### 📄 `now.md`
 
+- 🧪 Building **[flaky-tracker](https://github.com/tenzin-ja/flaky-tracker)**: a GitHub App that spots flaky tests and flags them on PRs
 - 🃏 Building **[Cardfolio](https://github.com/tenzin-ja/cardfolio)**: a trading-card collection & portfolio tracker
 - 🧱 Learning backend architecture, API design, and database design
 - 🎓 Studying Math–CS at UC San Diego
@@ -13,12 +14,19 @@
 primary = ["Python", "SQL"]
 
 [backend]
-framework = "FastAPI"
-orm       = "SQLAlchemy"
-testing   = "pytest"
+frameworks = ["Django", "FastAPI"]
+orm        = "SQLAlchemy"
+tasks      = "Celery"
+
+[data]
+databases = ["PostgreSQL", "Redis"]
+
+[quality]
+testing = "pytest"
+linting = ["Ruff", "mypy"]
 
 [tools]
-vcs = "Git"
+devops = ["Docker", "GitHub Actions", "uv", "Git"]
 ```
 
 ### 💭 `notes.txt`

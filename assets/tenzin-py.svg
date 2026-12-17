@@ -28,7 +28,7 @@
     <text class="l m" style="animation-delay:.9s" x="66" y="66">    """Aspiring software engineer who learns best by building real things."""</text>
     <text class="l" style="animation-delay:1.3s" x="66" y="110"><tspan class="t">    major    </tspan><tspan class="o">= </tspan><tspan class="c">MathCS</tspan><tspan class="o">(</tspan><tspan class="t">school</tspan><tspan class="o">=</tspan><tspan class="s">"UC San Diego"</tspan><tspan class="o">)</tspan></text>
     <text class="l" style="animation-delay:1.6s" x="66" y="132"><tspan class="t">    location </tspan><tspan class="o">= </tspan><tspan class="s">"California"</tspan></text>
-    <text class="l" style="animation-delay:1.9s" x="66" y="154"><tspan class="t">    stack    </tspan><tspan class="o">= [</tspan><tspan class="s">"python"</tspan><tspan class="o">, </tspan><tspan class="s">"fastapi"</tspan><tspan class="o">, </tspan><tspan class="s">"sqlalchemy"</tspan><tspan class="o">, </tspan><tspan class="s">"sql"</tspan><tspan class="o">, </tspan><tspan class="s">"pytest"</tspan><tspan class="o">, </tspan><tspan class="s">"git"</tspan><tspan class="o">]</tspan></text>
+    <text class="l" style="animation-delay:1.9s" x="66" y="154"><tspan class="t">    stack    </tspan><tspan class="o">= [</tspan><tspan class="s">"python"</tspan><tspan class="o">, </tspan><tspan class="s">"django"</tspan><tspan class="o">, </tspan><tspan class="s">"fastapi"</tspan><tspan class="o">, </tspan><tspan class="s">"postgres"</tspan><tspan class="o">, </tspan><tspan class="s">"redis"</tspan><tspan class="o">, </tspan><tspan class="s">"docker"</tspan><tspan class="o">]</tspan></text>
     <g class="l" style="animation-delay:2.3s"><rect class="cur" x="66" y="164" width="2" height="17" fill="#ffcb6b"/></g>
   </g>
 
