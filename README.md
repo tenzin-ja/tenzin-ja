@@ -25,9 +25,10 @@ vcs = "Git"
 
 ```text
 when I'm not coding:
-  - listening to music
+  - exploring new music
   - hitting the gym
-  - doomscrolling (it's research, I promise)
+  - learning
+  - doomscrolling 
 ```
 
 <sub>🐍 <code>tenzin.py</code> · compiled with curiosity · last modified: today</sub>
